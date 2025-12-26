@@ -1,0 +1,24 @@
+package com.demo.test;
+
+import com.demo.beans.MyClass;
+import com.demo.threads.MyFactorialThread;
+
+public class TestMultithreading extends MyClass {
+
+	public static void main(String[] args) {
+		MyClass ob = new MyClass();
+		
+		MyFactorialThread fth = new MyFactorialThread(5,ob);
+		fth.start();
+		
+		try {
+			fth.join();
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
+		
+		System.out.println("main function continues");
+	}
+
+
+}

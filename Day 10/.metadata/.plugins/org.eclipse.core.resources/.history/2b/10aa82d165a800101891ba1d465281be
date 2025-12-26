@@ -1,0 +1,9 @@
+package com.demo.beans;
+
+public class Items {
+	private int iId;
+	private String iName;
+	private int iQuantity;
+	private double iPrice;
+
+}

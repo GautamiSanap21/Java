@@ -1,0 +1,54 @@
+import java.util.Scanner;
+public class TestServices {
+
+	public static boolean addNewTest() {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter Test ID: ");
+		int testID = sc.nextInt();
+		System.out.print("Enter Test Name: ");
+		int testName = sc.nextInt();
+		System.out.print("Enter Test Date: ");
+		int testDate = sc.nextInt();
+		
+		System.out.print("Enter Question Number:" );
+		int queNo = sc.nextInt();
+		System.out.print("Enter Question:" );
+		String queText = sc.next();
+		System.out.print("Enter Option 1" );
+		String option1 = sc.next();
+		System.out.print("Enter Option 2" );
+		String option2 = sc.next();
+		System.out.print("Enter Option 3" );
+		String option3 = sc.next();
+		System.out.print("Enter Option 4" );
+		String option4 = sc.next();
+		System.out.print("Enter Answer" );
+		String answer = sc.next();
+		System.out.print("Enter Option 1" );
+		int marks = sc.nextInt();
+		
+		
+//		private int queNo;
+//		private String queText;
+//		private String option1;
+//		private String option2;
+//		private String option3;
+//		private String option4;
+//		private String answer;
+//		private int marks;
+		
+//		System.out.print("Enter Test Questions: ");
+//		int testID = sc.nextInt();
+//		private int testID;
+//		private String testName;
+//		private String testDate;
+//		private int queList[] = new int[10];
+		return false;
+		
+	}
+
+	
+
+	
+
+}

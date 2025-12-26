@@ -1,0 +1,13 @@
+package com.demo.test;
+
+import com.demo.service.AccountServices;
+
+public class testAccount {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		AccountServices.showAccounts();
+
+	}
+
+}

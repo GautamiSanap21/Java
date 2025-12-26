@@ -1,0 +1,13 @@
+package com.demo.dao;
+
+import com.demo.beans.Customer;
+
+public class OrderDAOImpl implements OrderDAO {
+
+	@Override
+	public boolean save(Customer c) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+}

@@ -1,0 +1,27 @@
+package com.demo.service;
+
+import java.util.Date;
+
+import com.demo.beans.Account;
+import com.demo.beans.CurrentAccount;
+import com.demo.beans.DematAccount;
+import com.demo.beans.SavingAccount;
+
+public class AccountServices {
+	static Account[] accArr;
+	static int count;
+	static {
+		accArr = new Account[100];
+		accArr[0] = new SavingAccount(100,"Abc","Def",123456890,"abc@gmail.com","1");
+		accArr[1] = new CurrentAccount(10, "Mno","Pqr",189712346,"mno@gmail.com","2");
+		accArr[2] = new DematAccount(3, 5000, "Tesla", 12, 675, new Date(2002,12,12), 776, new Date(2003,3,23), "Uvw","Xyz",238467890,"uvw@gmail.com","3");
+		count = 4;
+	}
+	
+	
+	public static void showAccounts() {
+		for (Account a : accArr) {
+			System.out.println(a);
+		}
+	}
+}

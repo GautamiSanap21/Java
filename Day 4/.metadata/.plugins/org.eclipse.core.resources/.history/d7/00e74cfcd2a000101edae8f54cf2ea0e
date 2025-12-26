@@ -1,0 +1,13 @@
+import java.util.Date;
+
+public class VehicleServices {
+	static Vehicle[] vehicles = new Vehicle[100]; 
+	static int cnt = 0;
+	static {
+		vehicles[0] = new Vehicle(01, "Abc", "2-wheeler", new Date(2002,11,11));
+		vehicles[1] = new Vehicle(01, "Def", "4-wheeler", new Date(2005,3,23));
+		vehicles[2] = new Vehicle(01, "Ghi", "4-wheeler", new Date(2000,6,12));
+	}
+	
+	
+}

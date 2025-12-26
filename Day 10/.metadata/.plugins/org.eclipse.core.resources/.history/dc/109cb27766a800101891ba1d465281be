@@ -1,0 +1,13 @@
+package com.demo.test;
+
+import com.demo.service.OrderServices;
+import com.demo.service.OrderServicesImpl;
+
+public class TestOrderMngmntSystem {
+
+	public static void main(String[] args) {
+		OrderServices oservices = new OrderServicesImpl();
+
+	}
+
+}

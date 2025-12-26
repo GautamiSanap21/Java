@@ -1,0 +1,9 @@
+package com.demo.beans;
+
+public class account {
+	private String fName;
+	private String lName;
+	private int mobileNo;
+	private String email;
+
+}

@@ -1,0 +1,26 @@
+package com.demo.test;
+import java.util.Scanner;
+
+public class StudentMngmntSystem {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		
+		int choice = 0;
+		do {
+			System.out.println("1. Add New Student \n2. Display All Students \n3. Sort By Id \\n4. Sort By Name \\n5. Sort By Name");
+			switch (key) {
+			case value: {
+				
+				yield type;
+			}
+			default:
+				throw new IllegalArgumentException("Unexpected value: " + key);
+			}
+			
+		} while (condition);
+
+	}
+
+}

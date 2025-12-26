@@ -1,0 +1,11 @@
+package com.demo.test;
+
+import java.io.BufferedInputStream;
+
+public class TestBufferedIOStream {
+
+	public static void main(String[] args) {
+	BufferedInputStream bis = new BufferedInputStream(new )
+	}
+
+}

@@ -1,0 +1,14 @@
+package com.demo.beans;
+
+import java.util.Date;
+
+public class dematAccount extends account {
+	private int interestRate;
+	private int minimumBal;
+	private String shareName;
+	private int noOfShares;
+	private int buyingPrice;
+	private Date purchaseDate;
+	private int sellingPrice;
+	private Date sellingDate;
+}

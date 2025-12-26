@@ -1,0 +1,12 @@
+package com.demo.test;
+
+import java.util.Set;
+
+public class HashSetPr {
+
+	public static void main(String[] args) {
+		Set<Integer> iset = new HashSet();
+
+	}
+
+}

@@ -1,0 +1,12 @@
+package com.demo.service;
+
+import com.demo.dao.OrderDAO;
+import com.demo.dao.OrderDAOImpl;
+
+public class OrderServicesImpl implements OrderServices {
+	private static OrderDAO odao;
+	OrderServicesImpl(){
+		odao = new OrderDAOImpl();
+	}
+
+}

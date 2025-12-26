@@ -1,0 +1,26 @@
+package com.demo.test;
+
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+
+public class TestDataIOStream {
+
+	public static void main(String[] args) {
+	try {
+		DataInputStream dis = new DataInputStream(new FileInputStream("myfile.txt"));
+		DataOutputStream dos = new DataOutputStream(new FileOutputStream("myfilecopy.txt"));
+		System.out.println("file is open");
+	} catch (FileNotFoundException e) {
+		e.printStackTrace();
+	}
+	
+	
+	
+	
+	
+	}
+
+}

@@ -1,0 +1,26 @@
+import java.util.Scanner;
+public class TestServices {
+
+	public static boolean addNewTest() {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter Test ID: ");
+		int testID = sc.nextInt();
+		System.out.print("Enter Test Name: ");
+		int testID = sc.nextInt();
+		System.out.print("Enter Test Date: ");
+		int testID = sc.nextInt();
+		System.out.print("Enter Test Questions: ");
+		int testID = sc.nextInt();
+		private int testID;
+		private String testName;
+		private String testDate;
+		private int queList[] = new int[10];
+		return false;
+		
+	}
+
+	
+
+	
+
+}

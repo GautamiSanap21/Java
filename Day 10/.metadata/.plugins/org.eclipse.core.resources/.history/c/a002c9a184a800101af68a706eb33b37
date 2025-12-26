@@ -1,0 +1,69 @@
+package com.demo.test;
+
+import java.util.Scanner;
+import java.util.Set;
+import java.util.List;
+import java.util.Map;
+
+import com.demo.beans.Customer;
+import com.demo.beans.Items;
+import com.demo.service.OrderServices;
+import com.demo.service.OrderServicesImpl;
+
+public class TestOrderMngmntSystem {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		OrderServices oservices = new OrderServicesImpl();
+		int choice  = 0;
+		
+		
+		do {
+			
+			System.out.println("1.Add new Customer \n2. Display All");
+			System.out.println("3. Display by Customer \n4. Exit\nEnter Choice");
+			choice = sc.nextInt();
+			
+			
+			switch (choice) {
+			case 1->{
+				boolean status = oservices.addNewCustomer();
+				if (status) {
+					System.out.println("Added Successfully");
+				}else {
+					System.out.println("Not Added");
+				}
+				
+			}
+			case 2->{
+				Map<Customer,List<Items>> omap=oservices.displayAll();
+				Set<Customer> keys=omap.keySet();
+				keys.forEach(c->System.out.println(c+"---->"+omap.get(c)));
+							
+			}
+			case 3->{
+				System.out.println("Enter customer id");
+				int cId = sc.nextInt();
+				Map<Customer,List<Items>> omap=oservices.displayByCustomer();
+				Customer c = omap.get(cId);
+				
+				if(c != null) {
+				    System.out.println(c);
+				} else {
+				    System.out.println("Not found");
+				}
+			}
+			
+			case 4->{
+				System.out.println("Thank you");
+			}
+			default->{
+				System.out.println("Invalid Choice");
+				}
+			}
+		} while (choice!=4);
+		
+	
+	}
+
+}

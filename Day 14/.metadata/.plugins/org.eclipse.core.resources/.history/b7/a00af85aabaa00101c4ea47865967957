@@ -1,0 +1,13 @@
+package com.demo.test;
+import com.demo.beans.Employee;
+import java.util.ArrayList;
+import java.util.List;
+
+public class TestObjectIOStream {
+
+	public static void main(String[] args) {
+		List<Employee> lst = new ArrayList<>();
+
+	}
+
+}

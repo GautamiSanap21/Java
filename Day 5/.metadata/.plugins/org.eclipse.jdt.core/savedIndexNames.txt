@@ -1,0 +1,4 @@
+INDEX VERSION 1.132+C:\Users\IET\Desktop\250845920024\JAVA\Lab\Day 5\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1567431806.index
+2262628844.index

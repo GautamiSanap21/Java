@@ -1,0 +1,23 @@
+package com.demo.test;
+import java.util.Scanner;
+
+import com.demo.service.EmployeeServiceImpl;
+
+public class EmployeeManagementSystem {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		EmployeeService eservice = new EmployeeServiceImpl();
+		int choice=0;
+		do {
+			System.out.println("1.Add new employee\n2.Display all\n3.Exit\nchoice");
+			switch (choice) {
+			case 1: {
+				boolean status addNewEmployee()
+			}
+			default:
+				throw new IllegalArgumentException("Unexpected value: " + choice);
+			}
+		} while (condition);
+
+}

@@ -1,0 +1,27 @@
+package com.demo.dao;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import com.demo.beans.Customer;
+import com.demo.beans.Items;
+
+public class OrderDAOImpl implements OrderDAO {
+	static Map<Customer, List<Items>> hm;
+	static {
+		hm = new HashMap<>();
+		Customer c1 = new Customer(1, "ABC", "126378912");
+		List<Items> lst = new ArrayList<>();
+		lst.add(new Items(100,"Chair", 5, 1000));
+		
+	}
+
+	@Override
+	public boolean save(Customer c) {
+		
+		return false;
+	}
+
+}

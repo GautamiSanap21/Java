@@ -1,0 +1,61 @@
+package com.demo.beans;
+
+public class Account {
+	private String fName;
+	private String lName;
+	private int mobileNo;
+	private String email;
+	private String id;
+	private int cnt = 0;
+	public Account() {
+		super();
+	}
+	public Account(String fName, String lName, int mobileNo, String email) {
+		super();
+		this.fName = fName;
+		this.lName = lName;
+		this.mobileNo = mobileNo;
+		this.email = email;
+		cnt++;
+		id = fName+lName+cnt;
+	}
+	public String getfName() {
+		return fName;
+	}
+	public void setfName(String fName) {
+		this.fName = fName;
+	}
+	public String getlName() {
+		return lName;
+	}
+	public void setlName(String lName) {
+		this.lName = lName;
+	}
+	public int getMobileNo() {
+		return mobileNo;
+	}
+	public void setMobileNo(int mobileNo) {
+		this.mobileNo = mobileNo;
+	}
+	public String getEmail() {
+		return email;
+	}
+	public void setEmail(String email) {
+		this.email = email;
+	}
+	public String getId() {
+		return id;
+	}
+	public void setId(String id) {
+		this.id = id;
+	}
+	@Override
+	public String toString() {
+		return "account [fName=" + fName + ", lName=" + lName + ", mobileNo=" + mobileNo + ", email=" + email + ", id="
+				+ id + "]";
+	}
+	
+	
+	
+
+}

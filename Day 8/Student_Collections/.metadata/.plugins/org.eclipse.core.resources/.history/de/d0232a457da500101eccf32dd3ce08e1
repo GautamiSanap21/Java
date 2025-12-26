@@ -1,0 +1,7 @@
+package com.demo.service;
+
+import com.demo.dao.StudentDAO;
+
+public interface StudentService extends Student {
+
+}

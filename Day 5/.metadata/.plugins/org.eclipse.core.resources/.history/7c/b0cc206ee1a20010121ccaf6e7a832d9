@@ -1,0 +1,7 @@
+
+public class Question {
+	private int queNo;
+	private String queText;
+	private String option1;
+	
+}

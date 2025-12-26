@@ -1,0 +1,23 @@
+import java.util.Date;
+
+public class Vehicle {
+	private int vehicleID;
+	private String vehicleOwnerName;
+	private String vehicleType;
+	private Date vehicleDateOfPurchase;
+	
+	public Vehicle() {
+		vehicleID = 0;
+		vehicleOwnerName = null;
+		vehicleType = null;
+		vehicleDateOfPurchase = null;
+	}
+	
+	public Vehicle(int vid, String name, String type, Date date ) {
+		vehicleID = vid;
+		vehicleOwnerName = name;
+		vehicleType = type;
+		vehicleDateOfPurchase = date;
+	}
+	
+}

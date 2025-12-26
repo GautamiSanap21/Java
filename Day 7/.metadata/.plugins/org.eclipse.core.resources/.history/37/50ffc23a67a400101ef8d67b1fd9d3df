@@ -1,0 +1,18 @@
+package com.demo.beans;
+
+public class ClassA {
+	private int x;
+	public final void m1() {
+		System.out.println(x+"in m1 method of class A");
+	}
+	private void m2() {
+		System.out.println("in m2 method of class B");
+	}
+	
+}
+class ClassB extends ClassA{
+//	public void m1();  --> final method
+	public void m2() {
+		System.out.println("in m2 method of class B");
+	};
+}

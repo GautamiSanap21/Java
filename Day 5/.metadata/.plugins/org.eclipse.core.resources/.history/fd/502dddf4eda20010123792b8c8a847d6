@@ -1,0 +1,57 @@
+
+public class Test {
+	private int testID;
+	private String testName;
+	private String testDate;
+	private Question[] queList = new Question[10];
+	
+	
+	public Test() {
+		super();
+	}
+	
+	public Test(int testID, String testName, String testDate, Question[] qlst) {
+		super();
+		this.testID = testID;
+		this.testName = testName;
+		this.testDate = testDate;
+		this.queList = qlst;
+	}
+
+	public int getTestID() {
+		return testID;
+	}
+
+	public String getTestName() {
+		return testName;
+	}
+
+	public String getTestDate() {
+		return testDate;
+	}
+
+	public int[] getQueList() {
+		return queList;
+	}
+
+	public void setTestID(int testID) {
+		this.testID = testID;
+	}
+
+	public void setTestName(String testName) {
+		this.testName = testName;
+	}
+
+	public void setTestDate(String testDate) {
+		this.testDate = testDate;
+	}
+
+	public void setQueList(int[] queList) {
+		this.queList = queList;
+	}
+	
+	
+	
+	
+	
+}

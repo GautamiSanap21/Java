@@ -1,0 +1,7 @@
+package com.demo.service;
+
+import com.demo.beans.Account;
+
+public class AccountServices {
+	static Account[] accArr
+}

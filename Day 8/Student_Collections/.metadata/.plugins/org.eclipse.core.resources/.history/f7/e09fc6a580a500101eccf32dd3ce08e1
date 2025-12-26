@@ -1,0 +1,30 @@
+package com.demo.service;
+
+import java.util.Scanner;
+
+import com.demo.beans.Student;
+
+public class StudentServiceImpl implements StudentService {
+
+	public static void addNewStudent() {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter Name");
+		String name = sc.next();
+		System.out.println("Enter ID");
+		int id = sc.nextInt();
+		System.out.println("Enter Marks(M1)");
+		int m1 = sc.nextInt();
+		System.out.println("Enter Marks(M2)");
+		int m2 = sc.nextInt();
+		System.out.println("Enter Marks(M3)");
+		int m3 = sc.nextInt();
+		Student s = new Student(id,name,m1,m2,m3);
+		
+		
+		
+		
+		
+		
+	}
+
+}

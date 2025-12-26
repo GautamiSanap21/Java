@@ -1,0 +1,8 @@
+package com.demo.beans;
+
+public class Employee {
+	private int eId;
+	private String eName;
+	private String desg;
+	private double sal;
+}

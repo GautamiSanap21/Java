@@ -1,0 +1,127 @@
+package com.demo.beans;
+
+import java.util.Date;
+
+public class DematAccount extends Account {
+	private int interestRate;
+	private int minimumBal;
+	private String shareName;
+	private int noOfShares;
+	private int buyingPrice;
+	private Date purchaseDate;
+	private int sellingPrice;
+	private Date sellingDate;
+	
+	
+	public DematAccount() {
+		super();
+	}
+	
+	
+	public DematAccount(int interestRate, int minimumBal, String shareName, int noOfShares, int buyingPrice,
+			Date purchaseDate, int sellingPrice, Date sellingDate, String fName, String lName, int mobileNo, String email, String id) {
+		super(fName,lName, mobileNo, email, id);
+		this.interestRate = interestRate;
+		this.minimumBal = minimumBal;
+		this.shareName = shareName;
+		this.noOfShares = noOfShares;
+		this.buyingPrice = buyingPrice;
+		this.purchaseDate = purchaseDate;
+		this.sellingPrice = sellingPrice;
+		this.sellingDate = sellingDate;
+	}
+
+
+	@Override
+	public String toString() {
+		return "dematAccount [interestRate=" + interestRate + ", minimumBal=" + minimumBal + ", shareName=" + shareName
+				+ ", noOfShares=" + noOfShares + ", buyingPrice=" + buyingPrice + ", purchaseDate=" + purchaseDate
+				+ ", sellingPrice=" + sellingPrice + ", sellingDate=" + sellingDate + "]";
+	}
+
+
+	public int getInterestRate() {
+		return interestRate;
+	}
+
+
+	public void setInterestRate(int interestRate) {
+		this.interestRate = interestRate;
+	}
+
+
+	public int getMinimumBal() {
+		return minimumBal;
+	}
+
+
+	public void setMinimumBal(int minimumBal) {
+		this.minimumBal = minimumBal;
+	}
+
+
+	public String getShareName() {
+		return shareName;
+	}
+
+
+	public void setShareName(String shareName) {
+		this.shareName = shareName;
+	}
+
+
+	public int getNoOfShares() {
+		return noOfShares;
+	}
+
+
+	public void setNoOfShares(int noOfShares) {
+		this.noOfShares = noOfShares;
+	}
+
+
+	public int getBuyingPrice() {
+		return buyingPrice;
+	}
+
+
+	public void setBuyingPrice(int buyingPrice) {
+		this.buyingPrice = buyingPrice;
+	}
+
+
+	public Date getPurchaseDate() {
+		return purchaseDate;
+	}
+
+
+	public void setPurchaseDate(Date purchaseDate) {
+		this.purchaseDate = purchaseDate;
+	}
+
+
+	public int getSellingPrice() {
+		return sellingPrice;
+	}
+
+
+	public void setSellingPrice(int sellingPrice) {
+		this.sellingPrice = sellingPrice;
+	}
+
+
+	public Date getSellingDate() {
+		return sellingDate;
+	}
+
+
+	public void setSellingDate(Date sellingDate) {
+		this.sellingDate = sellingDate;
+	}
+	
+	
+	
+	
+	
+	
+}

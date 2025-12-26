@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="com.demo.service.StudentService"/>
+    <fullyQualifiedTypeName name="com.demo.service.StudentServiceImpl"/>
+    <fullyQualifiedTypeName name="com.demo.dao.StudentDAO"/>
+    <fullyQualifiedTypeName name="com.demo.dao.StudentDAOImpl"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.util.Comparator"/>
+    <fullyQualifiedTypeName name="com.demo.beans.Student"/>
+</qualifiedTypeNameHistroy>

@@ -1,0 +1,7 @@
+package com.demo.interfaces;
+
+public interface Inter1 {
+	int add(int x,int y);
+	int max(int x,int y);
+	int max(int x,int y,int z);
+}

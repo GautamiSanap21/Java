@@ -1,0 +1,41 @@
+package com.demo.beans;
+
+public class CurrentAccount extends Account{
+	final private int interestRate = 1;
+	final private int minimumBal = 1000;
+	private int noOfTransPDay;
+	
+	
+	public CurrentAccount() {
+		super();
+	}
+
+
+	public CurrentAccount(int noOfTransPDay, String fName, String lName, int mobileNo, String email, String id) {
+		super(fName,lName, mobileNo, email, id);
+		this.noOfTransPDay = noOfTransPDay;
+	}
+
+
+	public int getNoOfTransPDay() {
+		return noOfTransPDay;
+	}
+
+
+	public void setNoOfTransPDay(int noOfTransPDay) {
+		this.noOfTransPDay = noOfTransPDay;
+	}
+
+
+	public int getInterestRate() {
+		return interestRate;
+	}
+
+
+	public int getMinimumBal() {
+		return minimumBal;
+	}
+	
+	
+	
+}

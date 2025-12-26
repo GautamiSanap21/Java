@@ -1,0 +1,17 @@
+package com.demo.test;
+
+import java.io.DataInputStream;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+public class TestDataIOStream {
+
+	public static void main(String[] args) {
+	try {
+		DataInputStream dis = new DataInputStream(new FileInputStream("myfile.txt"));
+	} catch (FileNotFoundException e) {
+		e.printStackTrace();
+	}
+	}
+
+}

@@ -1,0 +1,9 @@
+package com.demo.dao;
+
+import com.demo.beans.Customer;
+
+public interface OrderDAO {
+
+	boolean save(Customer c);
+
+}

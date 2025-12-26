@@ -1,0 +1,22 @@
+package com.demo.test;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+
+public class TestCopy {
+
+	public static void main(String[] args) {
+		try {
+			FileOutputStream fos = new FileOutputStream("myfilecopy.txt");
+			FileInputStream fis = new FileInputStream("myfile.txt");
+			fos.write(65);
+//			FileInputStream fis =  new FileInputStream("myfile.txt");
+		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+	}
+
+}

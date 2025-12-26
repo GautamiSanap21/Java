@@ -1,0 +1,26 @@
+
+public class TestQMain {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int key = 0;
+		do {
+			switch (key) {
+			case 1: 
+				boolean status = TestServices.addNewTest();
+				if (status) {
+					System.out.println("Test Added Successfully...");
+				} else {
+					System.out.println("Error: Test Not Added");
+				}
+				
+			case 1: 
+				boolean status = TestServices.addNewTest();
+			default:
+				throw new IllegalArgumentException("Unexpected value: " + key);
+			}
+		} while (condition);
+		
+	}
+
+}

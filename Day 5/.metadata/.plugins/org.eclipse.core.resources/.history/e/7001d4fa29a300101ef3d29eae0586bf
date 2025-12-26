@@ -1,0 +1,11 @@
+
+public class TestQuestion {
+
+	public static void main(String[] args) {
+		Question qlst = {
+				new Question(3,"what are ")
+		}
+
+	}
+
+}

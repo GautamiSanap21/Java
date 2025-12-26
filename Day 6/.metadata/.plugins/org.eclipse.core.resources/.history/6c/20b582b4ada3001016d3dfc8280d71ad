@@ -1,0 +1,7 @@
+package com.demo.beans;
+
+public class currentAccount extends account{
+	final private int interestRate = 1;
+	final private int minimumBal = 1000;
+	private int noOfTransPDay;
+}

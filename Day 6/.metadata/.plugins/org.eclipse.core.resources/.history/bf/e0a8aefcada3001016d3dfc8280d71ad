@@ -1,0 +1,8 @@
+package com.demo.beans;
+
+public class savingAccount extends account{
+	final private int interestRate = 4;
+	final private int minimumBal = 20000;
+	private int chequeNo;
+
+}

@@ -1,0 +1,18 @@
+package com.demo.test;
+
+import java.util.List;
+import java.util.Optional;
+
+public class TestStreamFunctions {
+
+	public static void main(String[] args) {
+		List<Integer> lst = List.of(23,45,67,213,657);
+		Optional<Integer> maxnum = lst.stream().max(Integer::compare);
+		System.out.println("Maxnum is: "+maxnum.get());
+		Optional<Integer> minnum = lst.stream().min(Integer::compare);
+		System.out.println("Minimum is: "+minnum.get());
+
+
+	}
+
+}

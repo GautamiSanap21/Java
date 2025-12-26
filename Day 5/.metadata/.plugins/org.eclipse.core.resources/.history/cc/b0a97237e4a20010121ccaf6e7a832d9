@@ -1,0 +1,13 @@
+public class TestServices {
+
+	public static boolean addNewTest() {
+		Scanner sc = new Scanner(System.in);
+		return false;
+		
+	}
+
+	
+
+	
+
+}

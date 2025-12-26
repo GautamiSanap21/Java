@@ -1,0 +1,17 @@
+package com.demo.test;
+
+import com.demo.beans.ClassA;
+import com.demo.beans.MyClass;
+import com.demo.interfaces.Interface1;
+import com.demo.interfaces.Inter1;
+
+
+public class TestMyClass {
+
+	public static void main(String[] args) {
+		MyClass ob = new MyClass();
+		ob.add(2,3,4);
+		ob.max(3,8);
+		ob.max(9,1,23);
+	}
+}

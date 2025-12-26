@@ -1,0 +1,12 @@
+package com.demo.test;
+
+import java.io.DataInputStream;
+import java.io.FileInputStream;
+
+public class TestDataIOStream {
+
+	public static void main(String[] args) {
+	DataInputStream dis = new DataInputStream(new FileInputStream("myfile.txt"));
+	}
+
+}

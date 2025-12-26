@@ -1,0 +1,21 @@
+package com.demo.service;
+import java.util.Scanner;
+
+import com.demo.dao.OrderDAO;
+import com.demo.dao.OrderDAOImpl;
+
+public class OrderServicesImpl implements OrderServices {
+	private static OrderDAO odao;
+	public OrderServicesImpl(){
+		odao = new OrderDAOImpl();
+	}
+	
+	
+	@Override
+	public boolean addNewCustomer() {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter Customer ID: ");
+		return false;
+	}
+
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.demo.beans.CurrentAccount"/>
+    <fullyQualifiedTypeName name="com.demo.beans.DematAccount"/>
+    <fullyQualifiedTypeName name="java.util.Date"/>
+    <fullyQualifiedTypeName name="com.demo.service.AccountServices"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="com.demo.beans.SavingAccount"/>
+    <fullyQualifiedTypeName name="com.demo.beans.Account"/>
+    <fullyQualifiedTypeName name="com.demo.test.testAccount"/>
+    <fullyQualifiedTypeName name="java.text.SimpleDateFormat"/>
+    <fullyQualifiedTypeName name="java.text.ParseException"/>
+</qualifiedTypeNameHistroy>

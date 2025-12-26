@@ -1,0 +1,41 @@
+package com.demo.dao;
+
+import java.util.HashSet;
+import java.util.Set;
+
+import com.demo.beans.Employee;
+
+public class EmployeeDaoImpl implements EmployeeDao{
+	Set<Employee> eset = new HashSet();
+
+	@Override
+	public boolean save(Employee e) {
+		return eset.add(e);
+	}
+
+	@Override
+	public Set<Employee> findAll() {
+		return eset;
+		
+	}
+
+	@Override
+	public Employee findById(int id) {
+		for(Employee e:eset) {
+			if(e.getEmpid()==id) {
+				return e;
+			}
+		}
+		return null;
+	}
+
+	@Override
+	public Employee findByName(String name) {
+		for(Employee e:eset) {
+			if(e.getEmpName() == name) {
+				return e;
+			}
+		}
+	}
+
+}

@@ -1,0 +1,11 @@
+package com.demo.beans;
+
+public class MyString {
+	String s1 = "Test";
+	String s2 = "Test";
+	String s3 = s2;
+	String s4 = new String("Test");
+	s1 = "Welcome";
+	
+	
+}

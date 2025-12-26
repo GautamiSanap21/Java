@@ -1,0 +1,13 @@
+package com.demo.service;
+
+import com.demo.beans.Account;
+import com.demo.beans.SavingAccount;
+
+public class AccountServices {
+	static Account[] accArr;
+	static int count;
+	static {
+		accArr = new Account[100];
+		accArr[0] = new SavingAccount(100,"Abc","Def","123456890","abc@gmail.com","1");
+	}
+}

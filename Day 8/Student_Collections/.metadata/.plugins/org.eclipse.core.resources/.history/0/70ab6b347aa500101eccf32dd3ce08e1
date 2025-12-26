@@ -1,0 +1,16 @@
+package com.demo.dao;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.demo.beans.Student;
+
+public class StudentDAOImpl implements StudentDAO {
+	static List<Student> slist;
+	static {
+		slist = new ArrayList<>();
+		slist.add(new Student(1,"abc", 67,78,89));
+		
+	}
+
+}

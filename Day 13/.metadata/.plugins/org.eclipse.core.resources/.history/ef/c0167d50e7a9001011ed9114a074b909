@@ -1,0 +1,16 @@
+package com.demo.test;
+
+public class TestSalary {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		try {	
+			System.out.print("Enter Salary: ");
+			double sal = sc.nextDouble();
+		} catch (Exception e) {
+			// TODO: handle exception
+		}
+
+	}
+
+}

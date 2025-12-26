@@ -1,0 +1,30 @@
+package com.demo.test;
+
+import java.util.Set;
+import java.util.HashSet;
+
+public class HashSetPr {
+
+	public static void main(String[] args) {
+		Set<Integer> iset = new HashSet();
+		System.out.println(iset.size());
+		iset.add(23);//1
+		System.out.println(iset.size());
+		iset.add(34);//2
+		System.out.println(iset.size());
+		iset.add(45);//3
+		System.out.println(iset.size());
+		iset.add(56);//4
+		System.out.println(iset.size());
+		iset.add(66);//4
+		System.out.println(iset.size());
+		iset.add(76);//4
+		System.out.println(iset.size());
+		iset.add(67);//5
+		System.out.println(iset.size());
+		System.out.println(iset);
+	
+
+	}
+
+}

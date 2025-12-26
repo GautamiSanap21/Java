@@ -1,0 +1,7 @@
+
+public class VehicleServices {
+	static Vehicle[] vehicles = new Vehicle[100]; 
+	static int cnt = 0;
+	vehicles[0] = new Vehicle(01, "Abc", "2-wheeler", new Date(2002));
+	
+}

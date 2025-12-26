@@ -1,0 +1,12 @@
+package com.demo.test;
+
+import java.util.List;
+
+public class TestStreamFunctions {
+
+	public static void main(String[] args) {
+		List<Integer> lst = List.of(23,45,67,213,657);
+
+	}
+
+}

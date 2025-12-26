@@ -1,0 +1,16 @@
+package com.demo.test;
+import com.demo.beans.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.io.BufferedReader;
+
+public class TestBufferedReaderWriter {
+
+	public static void main(String[] args) {
+		List<Employee> lst = new ArrayList<>();
+		try(BufferReader br = new BufferReader(new FileReader("file2.txt"));
+				)
+
+	}
+
+}

@@ -1,0 +1,15 @@
+
+public class Vehicle {
+	private int vehicleID;
+	private String vehicleOwnerName;
+	private String vehicleType;
+	private String vehicleDateOfPurchase;
+	
+	public Vehicle() {
+		vehicleID = 0;
+		vehicleOwnerName = null;
+		vehicleType = null;
+		vehicleDateOfPurchase = null;
+	}
+	
+}
